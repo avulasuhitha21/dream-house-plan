@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>House Plan Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>2D House Plan & Interior Designer</h1>
+
+<div class="input-box">
+  <label>Land Area (sq.ft):
+    <input type="number" id="area" value="1200">
+  </label>
+
+  <label>Bedrooms:
+    <input type="number" id="bedroom" value="2">
+  </label>
+
+  <label>Kitchens:
+    <input type="number" id="kitchen" value="1">
+  </label>
+
+  <label>Washrooms:
+    <input type="number" id="washroom" value="2">
+  </label>
+
+  <label>Storage Rooms:
+    <input type="number" id="storage" value="1">
+  </label>
+
+  <label>Hall:
+    <input type="number" id="hall" value="1">
+  </label>
+
+  <button onclick="generatePlan()">Generate 2D Plans</button>
+</div>
+
+<div id="plans" class="plans"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
